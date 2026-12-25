@@ -1,5 +1,6 @@
 "use client";
 
+import { certificates } from "@/data/certificates";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowRight, ArrowUpRight, Award, BookOpen, Check, ChevronLeft, ChevronRight, CircleHelp, Copy, Download,
@@ -167,24 +168,13 @@ function ResumeApp({ onResumeDownload }: { onResumeDownload?: () => void }) {
 function FinderApp({ openApp }: { openApp: (id: AppId) => void }) {
   const [folder, setFolder] = useState("Projects");
   const folderNames = ["Projects", "Education", "Certificates", "Resume", "Notes"];
-  const certificates = [
-    "Agentic AI Certified Foundations Associate (ORACLE).pdf",
-    "AI Foundations Associate.pdf",
-    "CertificateOfCompletion_What Is Generative AI.pdf",
-    "Coursera  Introduction to Gen AI Learning path.pdf",
-    "Coursera AI foundamental.pdf",
-    "Coursera GOOGLE AI.pdf",
-    "Coursera KJ0CZ9ZOOWQZ.pdf",
-    "IBM GEN AI (EARN A DIGITAL CREDENTIAL).pdf",
-    "MongoDB CRUD.pdf",
-  ];
   return <div className="finder-layout">
     <aside className="finder-sidebar"><div className="finder-sidebar-heading"><Folder size={15} />Favorites</div>{folderNames.map((name) => <button key={name} className={folder === name ? "finder-selected" : ""} onClick={() => setFolder(name)}><Folder size={15} />{name}</button>)}</aside>
     <div className="finder-content"><div className="finder-toolbar"><span><ChevronLeft size={14} /><ChevronRight size={14} /></span><strong>{folder}</strong><span className="finder-path">AyushOS / {folder}</span></div>
       {folder === "Projects" && <div className="finder-grid">{projects.map((project) => <button className="finder-file" key={project.id} onClick={() => openApp("projects")}><span className={`finder-file-icon file-${project.accent}`}>{project.name.slice(0, 1)}</span><strong>{project.name}</strong><small>{project.category}</small></button>)}</div>}
       {folder === "Education" && <div className="finder-detail"><GraduationCap size={24} /><h3>{ownerProfile.education.degree}</h3><p>{ownerProfile.education.school}</p><span>{ownerProfile.education.start} – {ownerProfile.education.expectedGraduation} · expected</span><p>{resumeFacts.training}</p></div>}
       {folder === "Resume" && <button className="finder-file resume-finder-file" onClick={() => openApp("resume")}><span className="finder-file-icon file-cyan"><FileText size={22} /></span><strong>Ayush_Verma_Resume.pdf</strong><small>Preview or download</small></button>}
-      {folder === "Certificates" && <div className="finder-grid certificate-finder-grid">{certificates.map((file) => <a className="finder-file" key={file} href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/certificates/${encodeURIComponent(file)}`} target="_blank" rel="noopener noreferrer"><span className="finder-file-icon file-amber"><Award size={22} /></span><strong>{file}</strong><small>PDF certificate</small></a>)}</div>}
+      {folder === "Certificates" && <div className="finder-grid certificate-finder-grid">{certificates.map(({ file, title }) => <a className="finder-file" key={file} href={`${process.env.NEXT_PUBLIC_CERTIFICATE_BASE}/certificates/${encodeURIComponent(file)}`} target="_blank" rel="noopener noreferrer"><span className="finder-file-icon file-amber"><Award size={22} /></span><strong>{title}</strong><small>PDF certificate</small></a>)}</div>}
       {folder === "Notes" && <div className="finder-detail"><StickyNote size={23} /><h3>Notes stay on this device</h3><p>Whiteboard notes are stored in this browser&apos;s local storage and are never sent to Ayush.</p><button className="text-link" onClick={() => openApp("notes")}>Open Whiteboard <ArrowRight size={14} /></button></div>}
     </div>
   </div>;

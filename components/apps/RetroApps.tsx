@@ -1,5 +1,6 @@
 "use client";
 
+import { certificates } from "@/data/certificates";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Award, Check, Download, Eraser, ExternalLink, Github, LayoutGrid, Mic, MicOff, Move, Pause, Play, RotateCcw, Save, Search, ShieldCheck, SlidersHorizontal, Sparkles, Sun, Trash2, Undo2 } from "lucide-react";
 import { ownerProfile, projects, skillGroups } from "@/data/portfolio";
@@ -10,18 +11,7 @@ import { MusicAppContent } from "@/components/desktop/MusicPlayer";
 type OpenApp = (appId: AppId) => void;
 
 export function CertificationsApp() {
-  const certificates = [
-    { title: "Agentic AI Certified Foundations Associate", issuer: "Oracle", file: "Agentic AI Certified Foundations Associate (ORACLE).pdf" },
-    { title: "AI Foundations Associate", issuer: "Oracle", file: "AI Foundations Associate.pdf" },
-    { title: "What Is Generative AI", issuer: "LinkedIn Learning", file: "CertificateOfCompletion_What Is Generative AI.pdf" },
-    { title: "Introduction to Gen AI Learning Path", issuer: "Coursera", file: "Coursera  Introduction to Gen AI Learning path.pdf" },
-    { title: "AI Fundamentals", issuer: "Coursera", file: "Coursera AI foundamental.pdf" },
-    { title: "Google AI", issuer: "Coursera", file: "Coursera GOOGLE AI.pdf" },
-    { title: "Coursera AI Certificate", issuer: "Coursera", file: "Coursera KJ0CZ9ZOOWQZ.pdf" },
-    { title: "Generative AI Digital Credential", issuer: "IBM", file: "IBM GEN AI (EARN A DIGITAL CREDENTIAL).pdf" },
-    { title: "MongoDB CRUD", issuer: "MongoDB", file: "MongoDB CRUD.pdf" },
-  ];
-  return <div className="app-page credential-page"><header className="app-heading"><div><p className="app-eyebrow">CREDENTIAL FILE</p><h2>Certifications</h2><p className="app-description">Published certificates and course records available in this portfolio.</p></div><Award size={27} /></header><div className="credential-grid">{certificates.map((certificate) => <a className="credential-card" key={certificate.file} href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/certificates/${encodeURIComponent(certificate.file)}`} target="_blank" rel="noopener noreferrer"><span className="credential-icon"><Award size={21} /></span><span><strong>{certificate.title}</strong><small>{certificate.issuer}</small></span><ArrowUpRight size={15} /></a>)}</div><p className="evidence-footnote">Open a certificate to view or download the official PDF record.</p></div>;
+  return <div className="app-page credential-page"><header className="app-heading"><div><p className="app-eyebrow">CREDENTIAL FILE</p><h2>Certifications</h2><p className="app-description">Published certificates and course records available in this portfolio.</p></div><Award size={27} /></header><div className="credential-grid">{certificates.map((certificate) => <a className="credential-card" key={certificate.file} href={`${process.env.NEXT_PUBLIC_CERTIFICATE_BASE}/certificates/${encodeURIComponent(certificate.file)}`} target="_blank" rel="noopener noreferrer"><span className="credential-icon"><Award size={21} /></span><span><strong>{certificate.title}</strong><small>{certificate.issuer}</small></span><ArrowUpRight size={15} /></a>)}</div><p className="evidence-footnote">Open a certificate to view or download the official PDF record.</p></div>;
 }
 
 export function GithubApp() {

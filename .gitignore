@@ -9,6 +9,7 @@ test-results/
 .env*
 !.env.example
 private/
+public/certificates/
 *.log
 *.tsbuildinfo
 
