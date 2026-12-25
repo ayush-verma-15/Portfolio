@@ -2,11 +2,11 @@
 
 **Explore my projects, skills and résumé from one pixel-art desktop on your phone or laptop.**
 
-[Open the live desktop](https://ayush-verma-portfolio-henna.vercel.app/) · [Browse projects](https://ayush-verma-portfolio-henna.vercel.app/portfolio/) · [Download my résumé](https://ayush-verma-portfolio-henna.vercel.app/resume.pdf)
+[Open the live desktop](https://ayush-verma-portfolioo.vercel.app/) · [Browse projects](https://ayush-verma-portfolioo.vercel.app/portfolio/) · [Download my résumé](https://ayush-verma-portfolioo.vercel.app/resume.pdf)
 
 Hi, I'm **Ayush Verma**, a Computer Science and Engineering student at GLA University, Mathura, graduating in 2027. I build full-stack web apps and explore how AI can help with everyday tasks.
 
-[![AyushOS desktop showing project shortcuts, the music player and the pixel character](docs/desktop.png)](https://ayush-verma-portfolio-henna.vercel.app/)
+[![AyushOS desktop showing project shortcuts, the music player and the pixel character](docs/desktop.png)](https://ayush-verma-portfolioo.vercel.app/)
 
 [View the mobile layout](docs/mobile.png)
 
