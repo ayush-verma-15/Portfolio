@@ -198,7 +198,7 @@ test("plays the theme without a file, shares controls and plays local tracks", a
   await expect(audio).toHaveJSProperty("paused", true);
 });
 
-test("cycles through all three built-in tracks and plays a playlist selection", async ({ page }) => {
+test("cycles through all built-in tracks and plays a playlist selection", async ({ page }) => {
   const mini = page.locator(".retro-music-mini");
   const audio = page.locator("audio.audio-engine");
   const expectPlaying = async (name: string) => {
@@ -214,14 +214,15 @@ test("cycles through all three built-in tracks and plays a playlist selection", 
   await expectPlaying("Arcade Rush");
   await mini.getByLabel("Previous track").click();
   await expectPlaying("Sunset Loop");
-  for (const title of ["Arcade Rush", "Moonlit Keys", "Sunset Loop"]) {
+  const cycle = ["Arcade Rush", "Moonlit Keys", "Monsoon Chai", "Neon Drift", "Sunday Stroll", "Sunset Loop"];
+  for (const title of cycle) {
     await audio.evaluate((a: HTMLAudioElement) => { a.currentTime = a.duration - .25; });
     await expectPlaying(title);
   }
 
   await openFromLauncher(page, "Music Player");
   const app = page.getByRole("region", { name: "Music Player", exact: true });
-  await expect(app.getByRole("listitem")).toHaveCount(3);
+  await expect(app.getByRole("listitem")).toHaveCount(cycle.length);
   await app.getByRole("button", { name: /Moonlit Keys/ }).click();
   await expectPlaying("Moonlit Keys");
   await expect(app.getByRole("heading", { name: "Moonlit Keys" })).toBeVisible();

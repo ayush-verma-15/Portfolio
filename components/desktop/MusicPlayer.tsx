@@ -8,6 +8,9 @@ const builtInTracks: Track[] = [
   { name: "Sunset Loop", src: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/pixel-meadow.mp3`, bpm: 96 },
   { name: "Arcade Rush", src: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/arcade-rush.mp3`, bpm: 120 },
   { name: "Moonlit Keys", src: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/moonlit-keys.mp3`, bpm: 80 },
+  { name: "Monsoon Chai", src: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/monsoon-chai.mp3`, bpm: 84 },
+  { name: "Neon Drift", src: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/neon-drift.mp3`, bpm: 112 },
+  { name: "Sunday Stroll", src: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/sunday-stroll.mp3`, bpm: 96 },
 ];
 const asTime = (seconds: number) => `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, "0")}`;
 
