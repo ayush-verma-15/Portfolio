@@ -1,12 +1,18 @@
 # AyushOS
 
-**My portfolio, built as a pixel-art desktop.**
+**Explore my projects, skills and résumé from one pixel-art desktop on your phone or laptop.**
 
 [Open the live desktop](https://ayush-verma-portfolio-henna.vercel.app/) · [Browse projects](https://ayush-verma-portfolio-henna.vercel.app/portfolio/) · [Download my résumé](https://ayush-verma-portfolio-henna.vercel.app/resume.pdf)
 
 Hi, I'm **Ayush Verma**, a Computer Science and Engineering student at GLA University, Mathura, graduating in 2027. I build full-stack web apps and explore how AI can help with everyday tasks.
 
-I built AyushOS so you can explore my work the way you'd explore a computer. Open a project, keep my résumé beside it, or put on a track while you look around.
+[![AyushOS desktop showing project shortcuts, the music player and the pixel character](docs/desktop.png)](https://ayush-verma-portfolio-henna.vercel.app/)
+
+[View the mobile layout](docs/mobile.png)
+
+## One design decision
+
+I wanted music to keep playing when visitors minimized the player or switched to another app. I put one audio element in a shared React provider. The full player and the compact controls both read the same playback position, volume and track. The [browser test](e2e/portfolio.spec.ts) checks that switching views preserves playback and that the playlist loops back to the first track.
 
 ## Try it out
 
