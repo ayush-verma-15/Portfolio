@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="b" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse"><stop stop-color="#071126"/><stop offset=".58" stop-color="#10244a"/><stop offset="1" stop-color="#281e57"/></linearGradient><radialGradient id="g" cx="0" cy="0" r="1" gradientTransform="matrix(530 0 0 360 886 211)" gradientUnits="userSpaceOnUse"><stop stop-color="#3e96ff" stop-opacity=".42"/><stop offset="1" stop-color="#7e68db" stop-opacity="0"/></radialGradient></defs>
+  <path fill="url(#b)" d="M0 0h1200v630H0z"/><path fill="url(#g)" d="M0 0h1200v630H0z"/>
+  <rect x="71" y="65" width="1058" height="500" rx="32" fill="#0b1b36" fill-opacity=".28" stroke="#d6e8ff" stroke-opacity=".18"/>
+  <rect x="112" y="107" width="51" height="51" rx="16" fill="#438fe8" fill-opacity=".3" stroke="#c5e1ff" stroke-opacity=".34"/>
+  <path d="m125 143 12-22 13 22h-6l-7-12-6 12h-6Z" fill="#eaf4ff"/><circle cx="149" cy="121" r="2.5" fill="#a9e5ff"/>
+  <text x="180" y="142" fill="#c7d8ef" font-family="Arial,sans-serif" font-size="21" font-weight="700">AyushOS</text>
+  <text x="111" y="258" fill="#f0f6ff" font-family="Arial,sans-serif" font-size="66" font-weight="700" letter-spacing="-3">Ayush Verma</text>
+  <text x="114" y="316" fill="#8fcaff" font-family="Arial,sans-serif" font-size="27">Full-Stack Developer &amp; AI/ML Enthusiast</text>
+  <text x="114" y="382" fill="#b6c6dd" font-family="Arial,sans-serif" font-size="21">A portfolio desktop for projects, learning notes, and systems.</text>
+  <g transform="translate(810 230)"><ellipse cx="120" cy="100" rx="150" ry="59" transform="rotate(-30 120 100)" fill="none" stroke="#9ccfff" stroke-opacity=".36"/><ellipse cx="120" cy="100" rx="128" ry="78" transform="rotate(43 120 100)" fill="none" stroke="#b4a2ff" stroke-opacity=".32"/><rect x="72" y="52" width="96" height="96" rx="29" transform="rotate(-8 72 52)" fill="#5e99df" fill-opacity=".38" stroke="#d8ebff" stroke-opacity=".3"/><text x="94" y="113" fill="#f1f7ff" font-family="monospace" font-size="28" font-weight="700">AV</text><circle cx="262" cy="32" r="6" fill="#8dd1ff"/></g>
+</svg>
