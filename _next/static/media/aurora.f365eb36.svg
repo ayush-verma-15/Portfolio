@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1200" fill="none">
+  <defs>
+    <linearGradient id="base" x1="145" y1="78" x2="1662" y2="1192" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071126"/><stop offset=".52" stop-color="#091B39"/><stop offset="1" stop-color="#111239"/>
+    </linearGradient>
+    <radialGradient id="blue" cx="0" cy="0" r="1" gradientTransform="matrix(988 94 -176 1856 139 165)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1C8EFF" stop-opacity=".44"/><stop offset="1" stop-color="#1C8EFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet" cx="0" cy="0" r="1" gradientTransform="matrix(-619 -6 14 -1437 1513 353)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9D7BFF" stop-opacity=".3"/><stop offset="1" stop-color="#9D7BFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbon" x1="24" y1="1074" x2="1640" y2="661" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#24C9FF" stop-opacity="0"/><stop offset=".38" stop-color="#56A9FF" stop-opacity=".33"/><stop offset=".72" stop-color="#9B7BFF" stop-opacity=".32"/><stop offset="1" stop-color="#9B7BFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="68"/></filter>
+  </defs>
+  <path fill="url(#base)" d="M0 0h1920v1200H0z"/>
+  <path fill="url(#blue)" d="M0 0h1920v1200H0z"/>
+  <path fill="url(#violet)" d="M0 0h1920v1200H0z"/>
+  <g filter="url(#blur)" opacity=".64"><path d="M-52 1047c261-199 481-325 711-342 250-18 446 160 659 121 193-35 327-239 683-285v393c-272-2-440 205-714 254-273 49-491-81-739-51-199 24-371 103-600 265v-355Z" fill="url(#ribbon)"/></g>
+  <path d="M-40 1020c302-210 514-279 723-288 264-11 440 161 659 118 207-41 354-221 629-248" stroke="#82BFFF" stroke-opacity=".19" stroke-width="2"/>
+  <path d="M-42 1092c282-179 496-243 698-247 268-6 451 155 673 115 223-40 362-195 635-230" stroke="#B0A1FF" stroke-opacity=".15" stroke-width="2"/>
+  <g fill="#E9F2FF" fill-opacity=".48"><circle cx="143" cy="181" r="1.5"/><circle cx="778" cy="237" r="1.2"/><circle cx="1551" cy="171" r="1.8"/><circle cx="1737" cy="441" r="1.1"/><circle cx="1124" cy="101" r="1.2"/><circle cx="384" cy="571" r="1.4"/></g>
+</svg>
